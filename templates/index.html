@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiabetesCheck</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DiabetesCheck</h1>
+        </header>
+        
+        <main>
+            <section class="form-section">
+                <h2>Periksa Diabetes</h2>
+                <form action="/predict" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="Pregnancies">Jumlah Kehamilan</label>
+                            <input type="number" id="Pregnancies" name="Pregnancies" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Glucose">Kadar Glukosa (mg/dL)</label>
+                            <input type="number" id="Glucose" name="Glucose" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="BloodPressure">Tekanan Darah (mmHg)</label>
+                            <input type="number" id="BloodPressure" name="BloodPressure" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="SkinThickness">Ketebalan Lipatan Kulit (mm)</label>
+                            <input type="number" id="SkinThickness" name="SkinThickness" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="Insulin">Kadar Insulin (μU/mL)</label>
+                            <input type="number" id="Insulin" name="Insulin" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="BMI">Indeks Massa Tubuh (BMI) (kg/m²)</label>
+                            <input type="number" step="0.1" id="BMI" name="BMI" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="DiabetesPedigreeFunction">Riwayat Diabetes Keluarga</label>
+                            <input type="number" step="0.001" id="DiabetesPedigreeFunction" name="DiabetesPedigreeFunction" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Age">Usia</label>
+                            <input type="number" id="Age" name="Age" required>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-check">Periksa Diabetes</button>
+                </form>
+            </section>
+            
+            <section class="info-section">
+                <h2>Tentang Database Diabetes PIMA Indians</h2>
+                <p>Database Diabetes PIMA Indians digunakan untuk memprediksi kemungkinan diabetes berdasarkan pengukuran diagnostik. Dataset ini berasal dari National Institute of Diabetes and Digestive and Kidney Diseases.</p>
+                <p>Semua fitur adalah indikator kesehatan penting yang berkontribusi dalam penilaian risiko diabetes.</p>
+            </section>
+        </main>
+        
+        <footer>
+            <p>© 2025 DiabetesCheck | Aplikasi Prediksi Diabetes</p>
+        </footer>
+    </div>
+</body>
+</html>

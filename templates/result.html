@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Pemeriksaan - DiabetesCheck</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DiabetesCheck</h1>
+        </header>
+        
+        <main>
+            <section class="result-section">
+                <h2>Hasil Pemeriksaan</h2>
+                <div class="result-card {{ 'positive' if result == 'Positif Diabetes' else 'negative' }}">
+                    <h3>{{ result }}</h3>
+                    <p>Probabilitas: {{ probability }}</p>
+                </div>
+                
+                <div class="recommendation">
+                    <h3>Rekomendasi</h3>
+                    <p>{{ recommendation }}</p>
+                </div>
+                
+                <a href="/" class="btn-back">Kembali ke Halaman Utama</a>
+            </section>
+        </main>
+        
+        <footer>
+            <p>© 2025 DiabetesCheck | Aplikasi Prediksi Diabetes</p>
+        </footer>
+    </div>
+</body>
+</html>
