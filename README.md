@@ -21,5 +21,5 @@ Aplikasi web untuk memprediksi diabetes menggunakan machine learning berbasis Fl
 
 1. Clone repository ini:
 ```bash
-git clone https://github.com/username/diabetes-prediction-app.git
+git clone https://github.com/TPUCode/diabetes-prediction-app.git
 cd diabetes-prediction-app
